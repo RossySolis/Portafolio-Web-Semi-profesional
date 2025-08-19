@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portafolio - Cynthia Solís</title>
+
+  <!-- Fuente Poppins desde Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Enlace al archivo de estilos externo -->
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+  <header>
+    <nav>
+      <h1>Cynthia R. Solís H.</h1>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h2>¡Hola! Soy Cynthia</h2>
+    <p>Titulada en Administración Industrial (SENATI)  y actual estudiante de la universidad continental del 3er ciclo; apasionada por el aprendizaje y la mejora continua.</p>
+  </section>
+
+  <section id="sobre-mi" class="mostrar">
+    <h2>Sobre mí</h2>
+    <div class="perfil">
+      <img src="img/perfil.jpeg" alt="Foto de Cynthia Solís" class="foto-perfil" />
+      <div class="descripcion">
+        <p>¡Hola! Soy <strong>Cynthia Solís</strong>, Titulada en Administración Industrial (SENATI) y estudiante universitaria de la carrera de Ingeniería de sistemas e informática. Tengo experiencia en áreas de apoyo administrativo, ventas y gerencial; disfruto enseñar a jóvenes cómo aplicar la mejora y la optimización de procesos en el trabajo.</p>
+        <p>Actualmente brindo apoyo administrativo en la Orquesta Show Internacional Generales de Huancayo, y apoyo para pequeños negocios de manera ocasional. Me apasiona crear soluciones funcionales y mejoras en cada oportunidadn.</p>
+      </div>
+    </div>
+  </section>
+  
+
+  <section id="proyectos">
+    <h2>Proyectos</h2>
+    <div class="proyecto">
+      <img src="img/portafolio.jpeg" alt="Captura del Proyecto 1" />
+      <h3>Presentación en Orcotuna 25/07/2025</h3>
+      <p>Santiago Familia Mejico.</p>
+      <a href="#" target="_blank">Ver Demo</a>
+      <a href="#" target="_blank">Código Fuente</a>
+    </div>
+    <div class="proyecto">
+      <img src="img/portafolio1.jpeg" alt="Captura del Proyecto 2" />
+      <h3>Presentación en Psje Santa Clara 16/08/2025</h3>
+      <p>Santiago de la Familia Romani.</p>
+      <a href="#" target="_blank">Ver Demo</a>
+      <a href="#" target="_blank">Código Fuente</a>
+    </div>
+  </section>
+
+  <section id="habilidades">
+    <h2>Habilidades</h2>
+    <ul class="habilidades">
+      <li>Excel Intermedio</li>
+      <li>Inglés Básico</li>
+      <li>Pyton</li>
+      <li>Canva</li>
+      <li>Genialy</li>
+      <li>Redes Sociales</li>
+      <li>Edición Básico</li>
+    </ul>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <form id="formulario-contacto">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required />
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" required />
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Cynthia Rossy Solis Hinostroza. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Enlace al archivo JS externo -->
+  <script src="script.js"></script>
+</body>
+
+</html>
